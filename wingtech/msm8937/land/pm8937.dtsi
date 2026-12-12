@@ -7,3 +7,10 @@
 		};
 	};
 };
+
+&pm8937_vadc {
+	case_therm {
+		qcom,scale-fn-type = <1>; /* SCALE_THERM_100K_PULLUP */
+		qcom,iio-chan-type-override = "IIO_TEMP";
+	};
+};
