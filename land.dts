@@ -41,3 +41,7 @@
 	xiaomi,device = "land";
 #endif
 };
+
+&blsp1_uart2 {
+	interrupts = <0 108 IRQ_TYPE_LEVEL_HIGH>;
+};
