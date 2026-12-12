@@ -3,6 +3,7 @@
 
 	ftech {
 		reg = <0x3E>;
+		interrupts = <65 IRQ_TYPE_EDGE_FALLING>;
 #ifndef CONFIG_TOUCHSCREEN_FTS_MI8937
 		ftech,virtual-key1 = <139 180 2000>;/*menu*/
 		ftech,virtual-key2 = <172 540 2000>;/*home*/
@@ -18,7 +19,7 @@
 #endif
 		reg = <0x50>;
 		interrupt-parent = <&tlmm>;
-		interrupts = <65 0x2008>;
+		interrupts = <65 IRQ_TYPE_EDGE_FALLING>;
 		vdd-supply = <&pm8937_l10>;
 		vcc_i2c-supply = <&pm8937_l5>;
 		pinctrl-names = "pmx_ts_active","pmx_ts_suspend",
